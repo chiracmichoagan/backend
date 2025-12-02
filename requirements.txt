@@ -1,0 +1,8 @@
+flask
+flask-cors
+rembg
+pillow
+numpy
+opencv-python-headless
+onnxruntime    # améliore la vitesse si rembg l'utilise
+tqdm
